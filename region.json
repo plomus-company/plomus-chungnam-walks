@@ -1,0 +1,49 @@
+{
+  "slug":"chungnam",
+  "name":"충남",
+  "en":"CHUNGNAM",
+  "tag":"백제의 돌탑과 서해의 붉은 노을",
+  "places":[
+    {
+      "name":"부여 정림사지",
+      "en":"Jeongnimsa Temple Site",
+      "theme":"garden",
+      "model":"pagoda",
+      "time":"morning",
+      "item":"석탑 책갈피",
+      "fact":"아침 햇살을 받은 돌지붕을 아래에서부터 세어 보세요. 백제 사람들이 세운 오층석탑이에요.",
+      "question":"정림사지에 남은 백제 석탑은 몇 층일까요?",
+      "answers":["세 층","다섯 층","일곱 층"],
+      "correct":1
+    },
+    {
+      "name":"태안 꽃지해수욕장",
+      "en":"Kkotji Beach",
+      "theme":"beach",
+      "model":"rock",
+      "time":"dusk",
+      "item":"노을 엽서",
+      "fact":"노을이 번지는 바다 위로 두 바위의 윤곽이 또렷해져요. 할미바위와 할아비바위예요.",
+      "question":"꽃지해수욕장의 할미바위와 짝을 이루는 바위는 무엇일까요?",
+      "answers":["촛대바위","사자바위","할아비바위"],
+      "correct":2
+    },
+    {
+      "name":"공주 공산성",
+      "en":"Gongsanseong Fortress",
+      "theme":"river",
+      "model":"fort",
+      "time":"night",
+      "item":"성곽 자석",
+      "fact":"산등성이를 따라 이어진 성벽 너머를 바라보세요. 공주 시내를 가로지르는 금강이 보여요.",
+      "question":"공산성 성곽에서 내려다보이는 강은 어디일까요?",
+      "answers":["금강","낙동강","영산강"],
+      "correct":0
+    }
+  ],
+  "sources":[
+    "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?assetnamel=&ccbaAsno=00090000&ccbaCpno=1113400090000&ccbaCtcd=34&ccbaKdcd=11&ccbaLcto=36&culPageNo=1&header=region&pageNo=1_1_3_0&returnUrl=%2Fheri%2Fcul%2FculSelectRegionList.do&s_ctcd=34&s_kdcd=",
+    "https://taean.go.kr/prog/tursmCn/tour/sub02_03/view.do?cntno=33",
+    "https://cyber.gongju.go.kr/onnuri/sub05_01_05.do"
+  ]
+}
